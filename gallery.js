@@ -14,6 +14,7 @@
     level: "Estimated from the character level shown in the picture, using that character's level history on auno.org.",
     order: "Estimated from the player's own file numbering, between pictures whose dates are known.",
     series: 'Taken from other pictures in the same series by the same player.',
+    event: 'The day of the event the picture shows, known from other sources.',
   };
   const DATE_NAMES = { ed: 'Inside the file', pd: 'In the address', sd: 'Server', fd: 'Forum', cd: 'First archived' };
 
