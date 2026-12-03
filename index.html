@@ -61,6 +61,13 @@ main { flex: 1; }
 .card p { color: var(--muted); font-size: 0.95rem; }
 .card .path { font: 0.78rem var(--mono); color: var(--notum); margin-top: 0.2rem; }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } .card:hover { transform: none; } }
+/* a project kept elsewhere (the animated series: its videos on YouTube, its write-up on GitHub): a card across both
+   columns, not itself a link, with a still and its two links */
+.sections .wide { grid-column: 1 / -1; }
+.card.wide:hover { border-color: var(--line); transform: none; }
+.card .still { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--line); margin: 0.35rem 0 0.15rem; }
+.card .cap { font-size: 0.8rem; }
+.card .links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font: 0.85rem var(--mono); margin-top: 0.2rem; }
 
 .foot { padding-block: 1.2rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
 </style>
@@ -69,7 +76,7 @@ main { flex: 1; }
 <header class="wrap top masthead">
   <img class="mark" src="logo.png" alt="" width="64" height="64">
   <h1>Anarchaeology</h1>
-  <p class="lede">An Anarchy Online archive.</p>
+  <p class="lede">An Anarchy Online archive</p>
 </header>
 <main class="wrap">
   <ul class="sections">
@@ -81,10 +88,16 @@ main { flex: 1; }
       <p>Funcom's official Anarchy Online forums from before the beta to the end of 2003, the way they looked in 2002.</p><span class="path">/forums</span></a></li>
     <li><a class="card" href="theory/"><span class="kicker">Measured in game on 18.8.62</span><h2>Theory</h2>
       <p>How Anarchy Online's combat numbers work, measured in game.</p><span class="path">/theory</span></a></li>
+    <li class="wide"><div class="card wide"><span class="kicker">2001, restored in 4K</span><h2>The Animated Series</h2>
+      <p>Funcom's four-episode animated series from 2001, upscaled to 4K with Topaz Starlight and fixed by hand.</p>
+      <img class="still" src="animated-series.jpg" width="1696" height="442" loading="lazy"
+        alt="Eleena, three ways: Funcom's blurry 2001 look, Starlight's upscale that misspells BABOONS, and the restoration with her shirt fixed.">
+      <p class="cap">Eleena, three ways: Funcom's blurry 2001 look, Starlight's upscale that misspells BABOONS, and the restoration with her shirt fixed.</p>
+      <span class="links"><a href="https://www.youtube.com/watch?v=fbWhNT7Bz5k">Watch on YouTube<span aria-hidden="true"> ↗</span></a><a href="https://github.com/Anarchaeology/animated-series">Read how it was done<span aria-hidden="true"> ↗</span></a></span></div></li>
   </ul>
 </main>
 <footer class="wrap foot">
-  <p>Anarchy Online and its artwork belong to Funcom. This is a non-commercial fan archive kept for history.</p>
+  <p>Anarchy Online and its artwork belong to Funcom. This is a non-commercial fan archive.</p>
 </footer>
 </body>
 </html>
