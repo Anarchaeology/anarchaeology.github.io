@@ -1,9 +1,12 @@
 # Anarchaeology
 
-Images from the early days of Anarchy Online, recovered from the Wayback Machine — fan sites, guild pages and official pages from 1999–2003 that now survive only in the Internet Archive.
+The front page of **https://anarchaeology.github.io/**, which leads to the site's sections. Each section is its own repository:
 
-Browse it at **https://anarchaeology.github.io/**.
+- [Timeline](https://anarchaeology.github.io/timeline/): the history of Anarchy Online told through its patch notes and major events ([Anarchaeology/timeline](https://github.com/Anarchaeology/timeline))
+- [Photos](https://anarchaeology.github.io/photos/): images from the early days of Anarchy Online, recovered from the Wayback Machine ([Anarchaeology/photos](https://github.com/Anarchaeology/photos))
+- [Forums](https://anarchaeology.github.io/forums/): Funcom's official Anarchy Online forums from before the beta to the end of 2003 ([Anarchaeology/forums](https://github.com/Anarchaeology/forums))
+- [Theory](https://anarchaeology.github.io/theory/): how Anarchy Online's combat numbers work, measured in game ([Anarchaeology/theory](https://github.com/Anarchaeology/theory))
 
-Every picture links back to its saved copy on the Wayback Machine, and each one is dated as early as the evidence allows: a date stored in the file or its address, the original server's date, the day it was first linked on a forum or listed on a gallery page, or the day the Wayback Machine first saved it.
+The picture gallery used to be this page; old links to its pictures (`/#<id>`) are sent on to `/photos/#<id>`.
 
-Anarchy Online and its artwork belong to Funcom. Screenshots belong to the players and sites that made them. This is a non-commercial fan archive kept for history — to ask for a picture to be removed or credited, [open an issue](https://github.com/Anarchaeology/anarchaeology.github.io/issues).
+Anarchy Online and its artwork belong to Funcom. This is a non-commercial fan archive kept for history.
