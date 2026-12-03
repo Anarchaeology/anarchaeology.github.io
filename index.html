@@ -67,7 +67,9 @@ main { flex: 1; }
 .card.wide:hover { border-color: var(--line); transform: none; }
 .card .still { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--line); margin: 0.35rem 0 0.15rem; }
 .card .cap { font-size: 0.8rem; }
-.card .links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font: 0.85rem var(--mono); margin-top: 0.2rem; }
+/* the two links at either end of one line; wrapped onto two lines on a narrow screen, both start at the left (with
+   space-between, a line holding one item puts it at the start) */
+.card .links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.4rem 1.4rem; font: 0.85rem var(--mono); margin-top: 0.2rem; }
 
 .foot { padding-block: 1.2rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
 </style>
@@ -91,7 +93,7 @@ main { flex: 1; }
     <li class="wide"><div class="card wide"><span class="kicker">2001, restored in 4K</span><h2>The Animated Series</h2>
       <p>Funcom's four-episode animated series from 2001, upscaled to 4K with Topaz Starlight and fixed by hand.</p>
       <img class="still" src="animated-series.jpg" width="1696" height="442" loading="lazy"
-        alt="Eleena, three ways: Funcom's blurry 2001 look, Starlight's upscale that misspells BABOONS, and the restoration with her shirt fixed.">
+        alt="">
       <p class="cap">Eleena, three ways: Funcom's blurry 2001 look, Starlight's upscale that misspells BABOONS, and the restoration with her shirt fixed.</p>
       <span class="links"><a href="https://www.youtube.com/watch?v=fbWhNT7Bz5k">Watch on YouTube<span aria-hidden="true"> ↗</span></a><a href="https://github.com/Anarchaeology/animated-series">Read how it was done<span aria-hidden="true"> ↗</span></a></span></div></li>
   </ul>
