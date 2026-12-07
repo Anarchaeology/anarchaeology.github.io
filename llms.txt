@@ -3,18 +3,19 @@
 > An Anarchy Online archive: the game's history through its patch notes and major events, pictures and forums from its
 > early days, and how its combat numbers work, measured in game.
 
-Each section below has its own llms.txt, which says where its data is: read that first, then the data files it lists,
-one request each, rather than the pages. The whole site is hosted on GitHub Pages, which answers many requests in a
-short time with "429 Rate limit exceeded", for every section at once.
+Each section below has its own llms.txt, which says what to read there and in what order: start from it rather than
+crawling the pages. The whole site is hosted on GitHub Pages, which answers many requests in a short time with
+"429 Rate limit exceeded", for every section at once.
 
 ## Sections
 
 - [Timeline](https://anarchaeology.github.io/timeline/llms.txt): Anarchy Online's history told through its patch notes and major events: every patch from 2001 on, with its notes, its date and how that date is known, and the events between patches
-- [Photos](https://anarchaeology.github.io/photos/llms.txt): about 3,500 pictures from the early days of Anarchy Online, recovered from the Wayback Machine, nearly all from 1999 to 2003, each dated as early as the evidence allows
-- [Forums](https://anarchaeology.github.io/forums/llms.txt): Funcom's official Anarchy Online forums from before the beta in 2000 to the end of 2003, about 24,400 threads and 287,000 posts
-- [Theory](https://anarchaeology.github.io/theory/llms.txt): how Anarchy Online's combat numbers work, measured in game: hit chance, nano land chance, the damage multiplier from attack rating for each profession, and crit chance
+- [Photos](https://anarchaeology.github.io/photos/llms.txt): pictures from the early days of Anarchy Online, recovered from the Wayback Machine, each dated as early as the evidence allows
+- [Forums](https://anarchaeology.github.io/forums/llms.txt): Funcom's official Anarchy Online forums from before the beta in 2000 to the end of 2003
+- [Theory](https://anarchaeology.github.io/theory/llms.txt): how Anarchy Online's combat numbers work, measured in game
 
 ## Optional
 
-- [The Animated Series, restored](https://raw.githubusercontent.com/Anarchaeology/animated-series/main/README.md): Funcom's four-episode animated series from 2001, upscaled to 4K and fixed by hand, and how it was done; the videos are on [YouTube](https://www.youtube.com/watch?v=fbWhNT7Bz5k)
+- [The Animated Series, restored](https://raw.githubusercontent.com/Anarchaeology/animated-series/main/README.md): Funcom's four-episode animated series from 2001, upscaled to 4K and fixed by hand, and how it was done
+- [The Animated Series on YouTube](https://www.youtube.com/watch?v=fbWhNT7Bz5k): all four episodes, restored in 4K, in one video
 - [The source code](https://github.com/Anarchaeology): each section is its own repository on GitHub
