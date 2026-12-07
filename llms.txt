@@ -3,7 +3,7 @@
 > An Anarchy Online archive: the game's history through its patch notes and major events, pictures and forums from its
 > early days, and how its combat numbers work, measured in game.
 
-Each section below has its own llms.txt, which says what to read there and in what order: start from it rather than
+Each section below has its own llms.txt, which says what to read there: start from it rather than
 crawling the pages. The whole site is hosted on GitHub Pages, which answers many requests in a short time with
 "429 Rate limit exceeded", for every section at once.
 
