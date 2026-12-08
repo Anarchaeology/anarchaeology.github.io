@@ -59,19 +59,16 @@ main { flex: 1; }
 /* a card on hover only changes its border colour: a lift (translateY) made the text shimmer as it moved, worst in
    Firefox, and at the bottom edge it buzzed up and down (owner, 3 Dec 2026) */
 a.card:hover { border-color: var(--notum); }
-.card .kicker { font: 500 0.72rem var(--mono); letter-spacing: 0.05em; color: var(--amber); }
 .card h2 { font-size: 1.4rem; }
+/* a card that is a link has a blue title, as on Theory's front page: blue is the site's colour for what can be clicked */
+a.card h2 { color: var(--notum); }
 .card p { color: var(--muted); font-size: 0.95rem; }
-.card .path { font: 0.78rem var(--mono); color: var(--notum); margin-top: 0.2rem; }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
-/* a project kept elsewhere (the animated series: its videos on YouTube, its write-up on GitHub): a card across both
-   columns, not itself a link, with a still and its two links */
+/* a project kept elsewhere (the animated series, on YouTube; how it was done is in the video's pinned comment): a card
+   across both columns that links out, with a still and its caption */
 .sections .wide { grid-column: 1 / -1; }
 .card .still { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--line); margin: 0.35rem 0 0.15rem; }
 .card .cap { font-size: 0.8rem; }
-/* the two links at either end of one line; wrapped onto two lines on a narrow screen, both start at the left (with
-   space-between, a line holding one item puts it at the start) */
-.card .links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.4rem 1.4rem; font: 0.85rem var(--mono); margin-top: 0.2rem; }
 
 .foot { padding-block: 1.2rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
 </style>
@@ -84,20 +81,19 @@ a.card:hover { border-color: var(--notum); }
 </header>
 <main class="wrap">
   <ul class="sections">
-    <li><a class="card" href="timeline/"><span class="kicker">1999–2026</span><h2>Timeline</h2>
-      <p>The history of Anarchy Online told through its patch notes and major events.</p><span class="path">/timeline</span></a></li>
-    <li><a class="card" href="photos/"><span class="kicker">1999–2004</span><h2>Photos</h2>
-      <p>Images from the early days of Anarchy Online, recovered from the Wayback Machine.</p><span class="path">/photos</span></a></li>
-    <li><a class="card" href="forums/"><span class="kicker">2000–2003</span><h2>Forums</h2>
-      <p>Funcom's official Anarchy Online forums from before the beta to the end of 2003, the way they looked in 2002.</p><span class="path">/forums</span></a></li>
-    <li><a class="card" href="theory/"><span class="kicker">Measured in game on 18.8.62</span><h2>Theory</h2>
-      <p>How Anarchy Online's combat numbers work, measured in game.</p><span class="path">/theory</span></a></li>
-    <li class="wide"><div class="card wide"><span class="kicker">2001, restored in 4K</span><h2>The Animated Series</h2>
+    <li><a class="card" href="timeline/"><h2>Timeline</h2>
+      <p>The history of Anarchy Online from 1999 to 2026, told through its patch notes and major events.</p></a></li>
+    <li><a class="card" href="photos/"><h2>Photos</h2>
+      <p>Images from the early days of Anarchy Online, 1999 to 2004, recovered from the Wayback Machine.</p></a></li>
+    <li><a class="card" href="forums/"><h2>Forums</h2>
+      <p>Funcom's official Anarchy Online forums from before the beta to the end of 2003, the way they looked in 2002.</p></a></li>
+    <li><a class="card" href="theory/"><h2>Theory</h2>
+      <p>How Anarchy Online's combat numbers work, measured in game on patch 18.8.62.</p></a></li>
+    <li class="wide"><a class="card" href="https://www.youtube.com/watch?v=fbWhNT7Bz5k"><h2>The Animated Series on YouTube<span aria-hidden="true">&nbsp;↗</span></h2>
       <p>Funcom's four-episode animated series from 2001, upscaled to 4K with Topaz Starlight and fixed by hand.</p>
       <img class="still" src="animated-series.jpg" width="1696" height="442" loading="lazy"
         alt="">
-      <p class="cap">Eleena, three ways: Funcom's blurry 2001 look, Starlight's upscale that misspells BABOONS, and the restoration with her shirt fixed.</p>
-      <span class="links"><a href="https://www.youtube.com/watch?v=fbWhNT7Bz5k">Watch on YouTube<span aria-hidden="true">&nbsp;↗</span></a><a href="https://github.com/Anarchaeology/animated-series">Read how it was done<span aria-hidden="true">&nbsp;↗</span></a></span></div></li>
+      <p class="cap">Eleena, three ways: Funcom's blurry 2001 look, Starlight's upscale that misspells BABOONS, and the restoration with her shirt fixed.</p></a></li>
   </ul>
 </main>
 <footer class="wrap foot">
