@@ -70,6 +70,11 @@ a.card h2 { color: var(--notum); }
 .sections .wide { grid-column: 1 / -1; }
 .card .still { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--line); margin: 0.35rem 0 0.15rem; }
 .card .cap { font-size: 0.8rem; }
+/* a book (the strategy guide): a row of its pages across the card where the animated series has its still, from the
+   front cover to the back; a phone shows the first three so they stay big enough to make out */
+.card .pages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; margin: 0.35rem 0 0.15rem; }
+.card .pages img { display: block; width: 100%; height: auto; border-radius: 3px; border: 1px solid var(--line); }
+@media (max-width: 560px) { .card .pages { grid-template-columns: repeat(3, minmax(0, 1fr)); } .card .pages img:nth-child(n+4) { display: none; } }
 
 .foot { padding-block: 1.2rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
 </style>
@@ -90,6 +95,16 @@ a.card h2 { color: var(--notum); }
       <p>Funcom's official Anarchy Online forums from before the beta to the end of 2003, the way they looked in 2002.</p></a></li>
     <li><a class="card" href="theory/"><h2>Theory</h2>
       <p>How Anarchy Online's combat numbers work, measured in game on patch 18.8.62.</p></a></li>
+    <li class="wide"><a class="card" href="strategy-guide/"><h2>Strategy Guide</h2>
+      <p>Sybex's official strategy guide from 2001, written by Chris W. McCubbin, with scans courtesy of Spinnerite.</p>
+      <div class="pages">
+        <img src="guide-book-1.jpg" width="320" height="384" loading="lazy" alt="">
+        <img src="guide-book-2.jpg" width="320" height="384" loading="lazy" alt="">
+        <img src="guide-book-3.jpg" width="320" height="384" loading="lazy" alt="">
+        <img src="guide-book-4.jpg" width="320" height="384" loading="lazy" alt="">
+        <img src="guide-book-5.jpg" width="320" height="384" loading="lazy" alt="">
+      </div></a></li>
+    <!-- the one card that leaves the site comes last (owner, 11 Dec 2026) -->
     <li class="wide"><a class="card" href="https://www.youtube.com/watch?v=fbWhNT7Bz5k"><h2>The Animated Series on YouTube<span aria-hidden="true">&nbsp;↗</span></h2>
       <p>Funcom's four-episode animated series from 2001, upscaled to 4K with Topaz Starlight and fixed by hand.</p>
       <img class="still" src="animated-series.jpg" width="1696" height="442" loading="lazy"
